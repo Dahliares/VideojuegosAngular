@@ -1,10 +1,10 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
 import { Videojuegos } from "./components/videojuegos/videojuegos";
+import { VideojuegosTableComponent } from "./components/videojuegos-table/videojuegos-table";
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, Videojuegos],
+  imports: [Videojuegos, VideojuegosTableComponent],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
