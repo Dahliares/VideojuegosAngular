@@ -1,0 +1,12 @@
+.videojuegos-container{
+    background-color: lightslategray;
+}
+.title{
+    text-align: center;
+    padding: 10px;
+    font-size: larger;
+}
+.table{
+    margin: 20px;
+}
+

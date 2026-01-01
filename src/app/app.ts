@@ -4,7 +4,7 @@ import { VideojuegosTableComponent } from "./components/videojuegos-table/videoj
 
 @Component({
   selector: 'app-root',
-  imports: [Videojuegos, VideojuegosTableComponent],
+  imports: [Videojuegos],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })

@@ -1,0 +1,45 @@
+:host {
+  display: block;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 8px 12px 12px;
+  min-width: 300px;
+  max-height: 70vh;
+  overflow: auto;
+}
+
+mat-form-field {
+  width: 100%;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+@media (min-width: 600px) {
+  :host {
+    min-width: 520px;
+  }
+}
+
+/* Reduce internal padding of Material form-field to make inputs less tall */
+:host ::ng-deep .mat-form-field-infix {
+  padding: 4px 8px !important;
+}
+
+:host ::ng-deep input.mat-input-element,
+:host ::ng-deep textarea.mat-input-element {
+  padding: 6px 4px !important;
+  line-height: 1.2 !important;
+  height: auto !important;
+}
+
+:host ::ng-deep textarea.mat-input-element {
+  resize: vertical;
+}

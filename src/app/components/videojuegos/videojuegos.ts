@@ -1,10 +1,11 @@
 import { Component } from '@angular/core';
 import { Videojuego } from '../../models/videojuego';
 import { VideojuegosService } from '../../services/videojuegos';
+import { VideojuegosTableComponent } from "../videojuegos-table/videojuegos-table";
 
 @Component({
   selector: 'app-videojuegos',
-  imports: [],
+  imports: [VideojuegosTableComponent],
   templateUrl: './videojuegos.html',
   styleUrl: './videojuegos.css',
 })

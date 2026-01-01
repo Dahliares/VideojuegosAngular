@@ -1,4 +1,104 @@
 table {
   width: 100%;
-  margin-top: 1rem;
 }
+
+th{
+    background-color: lightslategray;
+}
+
+.filter {
+    padding: 7px;
+    width: 40%;
+    margin-bottom: 10px;
+    font-size: 12px;
+}
+
+.add-button {
+    padding: 6px;
+    margin-left: 10px;
+    background-color: lightgreen;
+}
+
+/* Forzar color de fondo en la cabecera Material table */
+:host ::ng-deep .mat-header-row,
+:host ::ng-deep .mat-header-cell,
+:host ::ng-deep th[mat-header-cell] {
+  background-color: turquoise !important;
+}
+
+/* Asegurar padding y contraste en celdas de cabecera */
+:host ::ng-deep .mat-header-cell {
+  padding: 12px 16px !important;
+  font-weight: 600;
+}
+
+/* Reducir altura de filas y padding de celdas */
+:host ::ng-deep .mat-row,
+:host ::ng-deep tr.mat-row {
+  height: auto !important;
+}
+
+:host ::ng-deep .mat-cell,
+:host ::ng-deep td.mat-cell {
+  padding: 6px 8px !important;
+  line-height: 1.2 !important;
+}
+
+:host ::ng-deep .mat-header-cell {
+  padding: 8px 12px !important;
+}
+
+/* Stronger overrides to shrink row height (covers MDC & non-MDC classes) */
+:host ::ng-deep table.mat-elevation-z8 tr.mat-header-row,
+:host ::ng-deep table.mat-elevation-z8 tr.mat-row,
+:host ::ng-deep table.mat-elevation-z8 .mat-header-row,
+:host ::ng-deep table.mat-elevation-z8 .mat-row,
+:host ::ng-deep table.mat-elevation-z8 .mat-mdc-row,
+:host ::ng-deep table.mat-elevation-z8 .mat-mdc-header-row {
+  height: 32px !important;
+  min-height: 32px !important;
+  max-height: 32px !important;
+}
+
+:host ::ng-deep table.mat-elevation-z8 td.mat-cell,
+:host ::ng-deep table.mat-elevation-z8 th.mat-header-cell,
+:host ::ng-deep table.mat-elevation-z8 td.mat-mdc-cell,
+:host ::ng-deep table.mat-elevation-z8 th.mat-mdc-header-cell {
+  padding-top: 4px !important;
+  padding-bottom: 4px !important;
+  padding-left: 8px !important;
+  padding-right: 8px !important;
+  line-height: 1 !important;
+  font-size: 13px !important;
+}
+
+/* If mat-form-field inside header affects height, reduce its internal padding */
+:host ::ng-deep table.mat-elevation-z8 .mat-form-field-infix {
+  padding: 0 0 !important;
+}
+
+/* Small action icon buttons to avoid increasing row height */
+:host ::ng-deep .action-btn {
+  width: 28px !important;
+  height: 28px !important;
+  min-width: 28px !important;
+  padding: 2px !important;
+  line-height: 1 !important;
+  vertical-align: middle !important;
+}
+
+:host ::ng-deep .action-btn mat-icon {
+  font-size: 16px !important;
+  height: 16px !important;
+  width: 16px !important;
+}
+
+/* Explicit colors for edit/delete icons */
+:host ::ng-deep .edit-btn mat-icon {
+  color: #1e88e5 !important; /* blue */
+}
+
+:host ::ng-deep .delete-btn mat-icon {
+  color: #e53935 !important; /* red */
+}
+
