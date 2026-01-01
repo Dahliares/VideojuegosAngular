@@ -2,16 +2,14 @@ import { Component } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { ReactiveFormsModule, FormBuilder, Validators, FormGroup } from '@angular/forms';
 import { MatDialogRef, MatDialogModule, MAT_DIALOG_DATA } from '@angular/material/dialog';
-import { MatFormFieldModule } from '@angular/material/form-field';
 import { Inject } from '@angular/core';
-import { MatInputModule } from '@angular/material/input';
 import { MatButtonModule } from '@angular/material/button';
 import { Videojuego } from '../../models/videojuego';
 
 @Component({
   selector: 'app-add-game-dialog',
   standalone: true,
-  imports: [CommonModule, ReactiveFormsModule, MatDialogModule, MatFormFieldModule, MatInputModule, MatButtonModule],
+  imports: [CommonModule, ReactiveFormsModule, MatDialogModule, MatButtonModule],
   templateUrl: './add-game-dialog.html',
   styleUrls: ['./add-game-dialog.css']
 })
@@ -25,13 +23,15 @@ export class AddGameDialogComponent {
     this.form = this.fb.group<Videojuego>({
       id: (data && data.id) ? data.id : 0 as number,
       nombre: [(data && data.nombre) ? data.nombre : '', Validators.required] as any,
-      consola: [(data && data.consola) ? data.consola : ''] as any,
+      plataforma: [(data && data.plataforma) ? data.plataforma : ''] as any,
       genero: [(data && data.genero) ? data.genero : ''] as any,
       saga: [(data && data.saga) ? data.saga : ''] as any,
-      formato: [(data && data.formato) ? data.formato : ''] as any,
+      region: [(data && data.region) ? data.region : ''] as any,
       idioma: [(data && data.idioma) ? data.idioma : ''] as any,
       estado: [(data && data.estado) ? data.estado : ''] as any,
       company: [(data && data.company) ? data.company : ''] as any,
+      manual: [(data && data.manual) ? data.manual : ''] as any,
+      disco: [(data && data.disco) ? data.disco : ''] as any,
       comentarios: [(data && data.comentarios) ? data.comentarios : ''] as any
     });
   }

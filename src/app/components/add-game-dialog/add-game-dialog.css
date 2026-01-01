@@ -7,13 +7,10 @@ form {
   flex-direction: column;
   gap: 6px;
   padding: 8px 12px 12px;
-  min-width: 300px;
-  max-height: 70vh;
+  min-width: 420px;
+  max-width: 740px;
+  max-height: 78vh;
   overflow: auto;
-}
-
-mat-form-field {
-  width: 100%;
 }
 
 .actions {
@@ -29,17 +26,49 @@ mat-form-field {
 }
 
 /* Reduce internal padding of Material form-field to make inputs less tall */
-:host ::ng-deep .mat-form-field-infix {
-  padding: 4px 8px !important;
+
+/* Plain input styles */
+.plain-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
 }
 
-:host ::ng-deep input.mat-input-element,
-:host ::ng-deep textarea.mat-input-element {
-  padding: 6px 4px !important;
-  line-height: 1.2 !important;
-  height: auto !important;
+.plain-form .columns {
+  display: flex;
+  gap: 24px;
 }
 
-:host ::ng-deep textarea.mat-input-element {
+.plain-form .col {
+  flex: 1 1 0;
+}
+
+.plain-form .field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.plain-form label {
+  font-size: 13px;
+  color: rgba(0,0,0,0.7);
+}
+
+.plain-form input,
+.plain-form textarea {
+  padding: 6px 8px;
+  font-size: 14px;
+  border: 1px solid #cfcfcf;
+  border-radius: 4px;
+  outline: none;
+}
+
+.plain-form input:focus,
+.plain-form textarea:focus {
+  border-color: #90caf9;
+  box-shadow: 0 0 0 2px rgba(144,202,249,0.18);
+}
+
+.plain-form textarea {
   resize: vertical;
 }

@@ -2,15 +2,11 @@ table {
   width: 100%;
 }
 
-th{
-    background-color: lightslategray;
-}
-
 .filter {
-    padding: 7px;
-    width: 40%;
-    margin-bottom: 10px;
+    padding: 10px;
+    width: 50%;
     font-size: 12px;
+    border-radius: 15px;
 }
 
 .add-button {
@@ -23,7 +19,8 @@ th{
 :host ::ng-deep .mat-header-row,
 :host ::ng-deep .mat-header-cell,
 :host ::ng-deep th[mat-header-cell] {
-  background-color: turquoise !important;
+  background-color: darkblue !important;
+  color: white !important;
 }
 
 /* Asegurar padding y contraste en celdas de cabecera */

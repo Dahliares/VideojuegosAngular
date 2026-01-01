@@ -1,52 +1,68 @@
 <h2 mat-dialog-title>Añadir juego</h2>
-<form [formGroup]="form" style="display:flex; flex-direction:column; gap:12px; padding:0 24px 16px;">
-  <mat-form-field appearance="outline">
-    <mat-label>Nombre</mat-label>
-    <input matInput formControlName="nombre" required />
-  </mat-form-field>
+<form [formGroup]="form" class="plain-form">
+    <div class="columns">
+        <div class="col">
+            <div class="field">
+                <label for="nombre">Nombre</label>
+                <input id="nombre" type="text" formControlName="nombre" required />
+            </div>
 
-  <mat-form-field appearance="outline">
-    <mat-label>Consola</mat-label>
-    <input matInput formControlName="consola" />
-  </mat-form-field>
+            <div class="field">
+                <label for="saga">Saga</label>
+                <input id="saga" type="text" formControlName="saga" />
+            </div>
 
-  <mat-form-field appearance="outline">
-    <mat-label>Género</mat-label>
-    <input matInput formControlName="genero" />
-  </mat-form-field>
+            <div class="field">
+                <label for="plataforma">Plataforma</label>
+                <input id="plataforma" type="text" formControlName="plataforma" />
+            </div>
 
-  <mat-form-field appearance="outline">
-    <mat-label>Saga</mat-label>
-    <input matInput formControlName="saga" />
-  </mat-form-field>
+            <div class="field">
+                <label for="genero">Género</label>
+                <input id="genero" type="text" formControlName="genero" />
+            </div>
 
-  <mat-form-field appearance="outline">
-    <mat-label>Formato</mat-label>
-    <input matInput formControlName="formato" />
-  </mat-form-field>
+            <div class="field">
+                <label for="region">Región</label>
+                <input id="region" type="text" formControlName="region" />
+            </div>
+        </div>
 
-  <mat-form-field appearance="outline">
-    <mat-label>Idioma</mat-label>
-    <input matInput formControlName="idioma" />
-  </mat-form-field>
+        <div class="col">
+            <div class="field">
+                <label for="idioma">Idioma</label>
+                <input id="idioma" type="text" formControlName="idioma" />
+            </div>
 
-  <mat-form-field appearance="outline">
-    <mat-label>Estado</mat-label>
-    <input matInput formControlName="estado" />
-  </mat-form-field>
+            <div class="field">
+                <label for="estado">Estado</label>
+                <input id="estado" type="text" formControlName="estado" />
+            </div>
 
-  <mat-form-field appearance="outline">
-    <mat-label>Compañía</mat-label>
-    <input matInput formControlName="company" />
-  </mat-form-field>
+            <div class="field">
+                <label for="company">Compañía</label>
+                <input id="company" type="text" formControlName="company" />
+            </div>
 
-  <mat-form-field appearance="outline">
-    <mat-label>Comentarios</mat-label>
-    <textarea matInput rows="2" formControlName="comentarios"></textarea>
-  </mat-form-field>
+            <div class="field">
+                <label for="manual">Manual</label>
+                <input id="manual" type="text" formControlName="manual" />
+            </div>
 
-  <div style="display:flex; justify-content:flex-end; gap:8px;">
-    <button mat-button type="button" (click)="cancel()">Cancelar</button>
-    <button mat-flat-button color="primary" type="button" (click)="save()" [disabled]="form.invalid">Guardar</button>
-  </div>
+            <div class="field">
+                <label for="disco">Disco</label>
+                <input id="disco" type="text" formControlName="disco" />
+            </div>
+        </div>
+    </div>
+
+    <div class="field">
+        <label for="comentarios">Comentarios</label>
+        <textarea id="comentarios" rows="2" formControlName="comentarios"></textarea>
+    </div>
+
+    <div class="actions">
+        <button mat-button type="button" (click)="cancel()">Cancelar</button>
+        <button mat-flat-button color="primary" type="button" (click)="save()" [disabled]="form.invalid">Guardar</button>
+    </div>
 </form>

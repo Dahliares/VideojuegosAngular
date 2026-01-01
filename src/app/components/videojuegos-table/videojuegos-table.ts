@@ -31,7 +31,7 @@ export class VideojuegosTableComponent implements AfterViewInit {
 
   // add actions column at end
   // displayedColumns order matters for the table
-  displayedColumns: string[] = ['id', 'nombre', 'genero', 'consola', 'company', 'estado', 'idioma', 'actions'];
+  displayedColumns: string[] = ['id', 'nombre','saga', 'genero', 'plataforma', 'company', 'estado', 'idioma', 'actions'];
   dataSource = new MatTableDataSource<Videojuego>([]);
 
   @ViewChild(MatPaginator) paginator!: MatPaginator;
@@ -51,7 +51,7 @@ export class VideojuegosTableComponent implements AfterViewInit {
   }
 
   openAddGame() {
-    const ref = this.dialog.open(AddGameDialogComponent, { width: '640px' });
+    const ref = this.dialog.open(AddGameDialogComponent, { width: '760px' });
     ref.afterClosed().subscribe((result: Videojuego | undefined) => {
       if (result) {
         this.videojuegosService.create(result).subscribe(created => {
@@ -62,7 +62,7 @@ export class VideojuegosTableComponent implements AfterViewInit {
   }
 
   openEditGame(row: Videojuego) {
-    const ref = this.dialog.open(AddGameDialogComponent, { width: '640px', data: row });
+    const ref = this.dialog.open(AddGameDialogComponent, { width: '760px', data: row });
     ref.afterClosed().subscribe((result: Videojuego | undefined) => {
       if (result) {
         // call update endpoint
